@@ -1,19 +1,19 @@
 # Claspr iOS SDK
 
-SDK 1.1.0. iOS 17 or later, Xcode 27.2 or later. Questions: hello@claspr.io.
+SDK 1.1.1. iOS 17 or later, Xcode 27.2 or later. Questions: hello@claspr.io.
 
 Claspr gives you an app ID and an SDK secret for your app.
 
 ## 1. Add the package
 
 In Xcode: File → Add Package Dependencies… → `https://github.com/claspr/claspr-ios-sdk` → Dependency Rule:
-Up to Next Major Version, from `1.1.0` → Add Package. Add the `ClasprSDK` library to your app target.
+Up to Next Major Version, from `1.1.1` → Add Package. Add the `ClasprSDK` library to your app target.
 
 Or in `Package.swift`:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/claspr/claspr-ios-sdk", from: "1.1.0"),
+    .package(url: "https://github.com/claspr/claspr-ios-sdk", from: "1.1.1"),
 ],
 targets: [
     .target(

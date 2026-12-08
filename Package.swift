@@ -1,6 +1,6 @@
 // swift-tools-version: 6.0
 
-// ClasprSDK 1.1.0, a binary framework. Setup: README.md.
+// ClasprSDK 1.1.1, a binary framework. Setup: README.md.
 
 import PackageDescription
 
@@ -13,8 +13,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "ClasprSDK",
-            url: "https://github.com/claspr/claspr-ios-sdk/releases/download/1.1.0/ClasprSDK.xcframework.zip",
-            checksum: "ea5ec867b76b0d750ff7ae4ca90390502344c615b042f841ec63d4117d5bfadb"
+            url: "https://github.com/claspr/claspr-ios-sdk/releases/download/1.1.1/ClasprSDK.xcframework.zip",
+            checksum: "bb8692d9418b5c9657360100e75078f1ba212ec6079f437e0c910e3afc0d5049"
         ),
     ]
 )
