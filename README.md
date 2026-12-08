@@ -77,3 +77,28 @@ try? Claspr.setUserID(userID)
 ```
 
 From code outside the main actor, use `Task { @MainActor in try? Claspr.setUserID(userID) }`.
+
+## 5. Ask for tracking permission (optional)
+
+The SDK has no method for the App Tracking Transparency prompt and never shows it. If your app shows the
+prompt, the SDK picks up the answer by itself: once the user allows tracking, it sends the IDFA. Without the
+permission it doesn't read the IDFA.
+
+Add `NSUserTrackingUsageDescription` to your app target's Info.plist with your text for the prompt, for
+example:
+
+```xml
+<key>NSUserTrackingUsageDescription</key>
+<string>We use this to measure which ads bring people to the app.</string>
+```
+
+Ask when your app is active and on screen, for example after onboarding, before or after step 3. A request from
+your `App` initializer or from `application(_:didFinishLaunchingWithOptions:)` shows no prompt.
+
+```swift
+import AppTrackingTransparency
+
+if ATTrackingManager.trackingAuthorizationStatus == .notDetermined {
+    ATTrackingManager.requestTrackingAuthorization { _ in }
+}
+```
