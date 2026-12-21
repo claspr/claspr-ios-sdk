@@ -4,6 +4,19 @@ SDK 1.2.0. iOS 17 or later, Xcode 27.2 or later. Questions: hello@claspr.io.
 
 Claspr gives you an app ID and an SDK secret for your app.
 
+## Integrate with a coding agent
+
+The [Claspr Agent Skill](https://github.com/claspr/agent-skills/tree/v1.2.0) helps Claude Code and Codex
+add the SDK or review an integration. Run this command in your app’s project directory, select your agent
+and open a new session.
+
+```sh
+npx skills@1.10.1 add claspr/agent-skills@v1.2.0 --skill claspr
+```
+
+Try “Check whether my app passes its saved sharing choice at startup and reports changes to Claspr.”
+The agent can review the code without access to your Claspr account.
+
 ## 1. Add the package
 
 In Xcode: File → Add Package Dependencies… → `https://github.com/claspr/claspr-ios-sdk` → Dependency Rule:
